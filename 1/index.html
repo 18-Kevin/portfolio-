@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kevin Chaudhary | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <header>
+    <nav class="glass">
+      <a class="brand" href="#home">KEVIN<span>.</span></a>
+      <button class="menu" aria-label="Open menu">☰</button>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle">☼</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">HELLO, I’M A WEB DEVELOPER</p>
+      <h1>Building <span>digital</span><br>experiences that matter.</h1>
+      <p class="intro">
+        I’m <strong>Kevin chaudhary</strong>, a
+        <span id="typing"></span><span class="caret">|</span>
+      </p>
+
+      <div class="buttons">
+        <a href="#projects">View My Work</a>
+        <a class="secondary" href="#contact">Contact Me</a>
+      </div>
+
+      <a class="scroll-cue" href="#about">Scroll to explore ↓</a>
+    </section>
+
+    <section id="about" class="section reveal">
+      <p class="eyebrow">ABOUT ME</p>
+      <h2>Turning ideas into memorable interfaces.</h2>
+      <p class="section-copy">
+        I create fast, accessible and engaging websites that help people and
+        brands make an impact online.
+      </p>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <p class="eyebrow">MY TOOLKIT</p>
+      <h2>Skills & expertise</h2>
+
+      <div class="skills">
+        <div class="skill">
+          <div><span>HTML & CSS</span><b>95%</b></div>
+          <i><em data-progress="95"></em></i>
+        </div>
+        <div class="skill">
+          <div><span>JavaScript</span><b>88%</b></div>
+          <i><em data-progress="88"></em></i>
+        </div>
+        <div class="skill">
+          <div><span>React</span><b>82%</b></div>
+          <i><em data-progress="82"></em></i>
+        </div>
+        <div class="skill">
+          <div><span>UI / UX Design</span><b>90%</b></div>
+          <i><em data-progress="90"></em></i>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h2>Featured projects</h2>
+
+      <div class="projects">
+        <article class="project">
+          <div class="project-number">01</div>
+          <h3>Nova Finance</h3>
+          <p>A simple dashboard that makes personal finance feel effortless.</p>
+          <a href="#contact">View case study ↗</a>
+        </article>
+
+        <article class="project">
+          <div class="project-number">02</div>
+          <h3>Studio Arc</h3>
+          <p>A distinct digital home for a creative practice with bold ideas.</p>
+          <a href="#contact">View case study ↗</a>
+        </article>
+
+        <article class="project">
+          <div class="project-number">03</div>
+          <h3>Wanderly</h3>
+          <p>A travel discovery platform built to inspire adventure.</p>
+          <a href="#contact">View case study ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section reveal">
+      <p class="eyebrow">MY JOURNEY</p>
+      <h2>Education & experience</h2>
+
+      <div class="timeline">
+        <article>
+          <time>2023 — Present</time>
+          <h3>Freelance Web Developer</h3>
+          <p>Creating high-performing products for clients worldwide.</p>
+        </article>
+        <article>
+          <time>2021 — 2023</time>
+          <h3>Frontend Developer · Bright Studio</h3>
+          <p>Built responsive experiences and design systems for brands.</p>
+        </article>
+        <article>
+          <time>2018 — 2021</time>
+          <h3>BSc, Computer Science</h3>
+          <p>Focused on software engineering and user experience.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <p class="eyebrow">LET’S CONNECT</p>
+      <h2>Have a project in mind?</h2>
+
+      <form id="contact-form" class="contact-form">
+        <input required placeholder="Your name" />
+        <input required type="email" placeholder="Email address" />
+        <textarea required placeholder="Tell me about your project"></textarea>
+        <button type="submit">Send message</button>
+        <p id="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 Kevin chaudhary. Crafted with care.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
